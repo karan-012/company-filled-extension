@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Company Filled</title>
+
+    <style>
+      body {
+        width: 300px;
+        font-family: Arial, sans-serif;
+        padding: 10px;
+      }
+
+      h3 {
+        margin-bottom: 8px;
+      }
+
+      input,
+      textarea,
+      button {
+        width: 100%;
+        margin-bottom: 6px;
+        padding: 6px;
+        box-sizing: border-box;
+      }
+
+      textarea {
+        resize: none;
+        height: 50px;
+      }
+
+      ul {
+        padding-left: 15px;
+        max-height: 150px;
+        overflow-y: auto;
+      }
+
+      li {
+        margin-bottom: 6px;
+        font-size: 12px;
+      }
+
+      .date {
+        color: gray;
+        font-size: 10px;
+      }
+
+      #jsonArea {
+        height: 100px;
+        overflow-y: auto;
+        font-size: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h3>Company Filled</h3>
+
+    <input id="companyInput" placeholder="Company name" />
+    <textarea id="descInput" placeholder="Description (optional)"></textarea>
+    <button id="saveBtn">Save Current Page</button>
+    <button id="exportBtn">View JSON</button>
+
+    <hr />
+
+    <ul id="companyList"></ul>
+
+    <textarea
+      id="jsonArea"
+      readonly
+      placeholder="JSON will appear here..."
+    ></textarea>
+
+    <script src="script.js"></script>
+  </body>
+</html>

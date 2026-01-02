@@ -1,0 +1,12 @@
+{
+  "name": "Company Filled Tracker",
+  "description": "Track companies where you have already filled applications",
+  "version": "1.0",
+  "manifest_version": 3,
+
+  "action": {
+    "default_popup": "index.html"
+  },
+
+  "permissions": ["storage", "tabs"]
+}
